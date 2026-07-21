@@ -1,0 +1,18 @@
+field,code,description,category
+record_type,observation,Measured values from surveys/reports,Type
+record_type,event,Policies/product launches/milestones,Type
+record_type,impact_link,Modeled relationships between events and indicators,Type
+record_type,target,Official policy goals,Type
+pillar,access,Account ownership and access to financial services,Pillar
+pillar,usage,Digital payment adoption and usage,Pillar
+pillar,infrastructure,Supporting infrastructure and enablers,Pillar
+category,policy,Government policy or regulation,Category
+category,product_launch,New product or service launch,Category
+category,market_entry,New market entrant,Category
+category,infrastructure,Infrastructure deployment,Category
+category,milestone,Significant achievement,Category
+impact_direction,positive,Event increases the indicator,Direction
+impact_direction,negative,Event decreases the indicator,Direction
+confidence,high,High confidence in data quality,Confidence
+confidence,medium,Moderate confidence,Confidence
+confidence,low,Low confidence,Confidence

@@ -1,0 +1,20 @@
+record_type,pillar,indicator,indicator_code,value_numeric,observation_date,category,event_name,event_description,parent_id,impact_direction,impact_magnitude,lag_months,evidence_basis,source_name,source_url,confidence,original_text,collected_by,collection_date,notes
+observation,access,Account Ownership Rate,ACC_OWNERSHIP,14,2011-01-01,,,,,,,,,Global Findex Database,https://www.worldbank.org/globalfindex,high,"14% of adults have account",Your Name,2026-07-21,
+observation,access,Account Ownership Rate,ACC_OWNERSHIP,22,2014-01-01,,,,,,,,,Global Findex Database,https://www.worldbank.org/globalfindex,high,"22% of adults have account",Your Name,2026-07-21,
+observation,access,Account Ownership Rate,ACC_OWNERSHIP,35,2017-01-01,,,,,,,,,Global Findex Database,https://www.worldbank.org/globalfindex,high,"35% of adults have account",Your Name,2026-07-21,
+observation,access,Account Ownership Rate,ACC_OWNERSHIP,46,2021-01-01,,,,,,,,,Global Findex Database,https://www.worldbank.org/globalfindex,high,"46% of adults have account",Your Name,2026-07-21,
+observation,access,Account Ownership Rate,ACC_OWNERSHIP,49,2024-01-01,,,,,,,,,Global Findex Database,https://www.worldbank.org/globalfindex,high,"49% of adults have account",Your Name,2026-07-21,
+observation,usage,Mobile Money Account Ownership,ACC_MM_ACCOUNT,0.5,2014-01-01,,,,,,,,,Global Findex Database,https://www.worldbank.org/globalfindex,medium,"0.5% mobile money accounts",Your Name,2026-07-21,
+observation,usage,Mobile Money Account Ownership,ACC_MM_ACCOUNT,1.2,2017-01-01,,,,,,,,,Global Findex Database,https://www.worldbank.org/globalfindex,medium,"1.2% mobile money accounts",Your Name,2026-07-21,
+observation,usage,Mobile Money Account Ownership,ACC_MM_ACCOUNT,4.7,2021-01-01,,,,,,,,,Global Findex Database,https://www.worldbank.org/globalfindex,high,"4.7% mobile money accounts",Your Name,2026-07-21,
+observation,usage,Mobile Money Account Ownership,ACC_MM_ACCOUNT,9.45,2024-01-01,,,,,,,,,Global Findex Database,https://www.worldbank.org/globalfindex,high,"9.45% mobile money accounts",Your Name,2026-07-21,
+observation,usage,Digital Payment Usage,USG_DIGITAL_PAYMENT,15,2014-01-01,,,,,,,,,Global Findex Database,https://www.worldbank.org/globalfindex,medium,"15% digital payments",Your Name,2026-07-21,
+observation,usage,Digital Payment Usage,USG_DIGITAL_PAYMENT,25,2017-01-01,,,,,,,,,Global Findex Database,https://www.worldbank.org/globalfindex,medium,"25% digital payments",Your Name,2026-07-21,
+observation,usage,Digital Payment Usage,USG_DIGITAL_PAYMENT,30,2021-01-01,,,,,,,,,Global Findex Database,https://www.worldbank.org/globalfindex,high,"30% digital payments",Your Name,2026-07-21,
+observation,usage,Digital Payment Usage,USG_DIGITAL_PAYMENT,35,2024-01-01,,,,,,,,,Global Findex Database,https://www.worldbank.org/globalfindex,high,"35% digital payments",Your Name,2026-07-21,
+event,,Telebirr Launch,EVENT_TELEBIRR,,2021-05-01,product_launch,Telebirr Launch,Mobile money service launched by Ethio Telecom,,,,,GSMA,https://www.gsma.com/sotir,high,"Telebirr launched in May 2021",Your Name,2026-07-21,
+event,,Safaricom Market Entry,EVENT_SAFARICOM,,2022-08-01,market_entry,Safaricom Entry,Safaricom entered Ethiopian market,,,,,GSMA,https://www.gsma.com/sotir,high,"Safaricom entered Ethiopia",Your Name,2026-07-21,
+event,,M-Pesa Entry,EVENT_MPESA,,2023-08-01,product_launch,M-Pesa Entry,M-Pesa mobile money launched in Ethiopia,,,,,GSMA,https://www.gsma.com/sotir,high,"M-Pesa launched in Ethiopia",Your Name,2026-07-21,
+impact_link,,,,,2024-06-01,,,EVENT_TELEBIRR,positive,5,12,"Historical evidence from Kenya M-Pesa",GSMA,https://www.gsma.com/sotir,high,,Your Name,2026-07-21,"Telebirr impact on mobile money adoption"
+impact_link,,,,,2024-06-01,,,EVENT_MPESA,positive,3,6,"Evidence from similar markets",GSMA,https://www.gsma.com/sotir,medium,,Your Name,2026-07-21,"M-Pesa impact on mobile money adoption"
+target,access,Account Ownership Target,TARGET_ACC_OWNERSHIP,60,2027-12-31,,,,,,,,,NFIS-II,https://nbe.gov.et,high,,Your Name,2026-07-21,"National Financial Inclusion Strategy target"
