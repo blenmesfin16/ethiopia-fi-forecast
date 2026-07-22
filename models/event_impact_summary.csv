@@ -1,0 +1,10 @@
+Event,Event Year,Indicator,Direction,Magnitude (pp),Lag (months),Confidence
+positive,,,5.0,12.0,Historical evidence from Kenya M-Pesa,
+positive,,,3.0,6.0,Evidence from similar markets,
+EVENT_TELEBIRR,,ACC_MM_ACCOUNT,positive,4.75,36,high
+EVENT_TELEBIRR,,ACC_OWNERSHIP,positive,3.0,24,medium
+EVENT_MPESA,,ACC_MM_ACCOUNT,positive,2.0,18,medium
+EVENT_MPESA,,USG_DIGITAL_PAYMENT,positive,5.0,12,medium
+EVENT_SAFARICOM,,USG_DIGITAL_PAYMENT,positive,3.0,24,low
+EVENT_SAFARICOM,,ACC_OWNERSHIP,positive,2.0,24,low
+EVENT_NFIS_II,,ACC_OWNERSHIP,positive,5.0,36,high

@@ -1,0 +1,129 @@
+{
+  "key_indicators": [
+    "ACC_OWNERSHIP",
+    "ACC_MM_ACCOUNT",
+    "USG_DIGITAL_PAYMENT"
+  ],
+  "base_values": {
+    "ACC_OWNERSHIP": 49.0,
+    "ACC_MM_ACCOUNT": 9.45,
+    "USG_DIGITAL_PAYMENT": 35.0
+  },
+  "methodology": "Event impact estimation using historical data and comparable country evidence",
+  "assumptions": [
+    "Impacts are additive",
+    "No interaction effects between events",
+    "Impact magnitude based on observed data",
+    "Lag periods from similar events"
+  ],
+  "confidence": {
+    "Telebirr \u2192 ACC_MM_ACCOUNT": "high",
+    "Telebirr \u2192 ACC_OWNERSHIP": "medium",
+    "M-Pesa \u2192 ACC_MM_ACCOUNT": "medium",
+    "M-Pesa \u2192 USG_DIGITAL_PAYMENT": "medium",
+    "NFIS-II \u2192 ACC_OWNERSHIP": "high"
+  },
+  "association_matrix": {
+    "ACC_MM_ACCOUNT": {
+      "EVENT_MPESA": 2.0,
+      "EVENT_NFIS_II": 0.0,
+      "EVENT_SAFARICOM": 0.0,
+      "EVENT_TELEBIRR": 4.75
+    },
+    "ACC_OWNERSHIP": {
+      "EVENT_MPESA": 0.0,
+      "EVENT_NFIS_II": 5.0,
+      "EVENT_SAFARICOM": 2.0,
+      "EVENT_TELEBIRR": 3.0
+    },
+    "USG_DIGITAL_PAYMENT": {
+      "EVENT_MPESA": 5.0,
+      "EVENT_NFIS_II": 0.0,
+      "EVENT_SAFARICOM": 3.0,
+      "EVENT_TELEBIRR": 0.0
+    }
+  },
+  "event_impacts": [
+    {
+      "Event": "positive",
+      "Event Year": null,
+      "Indicator": NaN,
+      "Direction": "5.0",
+      "Magnitude (pp)": 12.0,
+      "Lag (months)": "Historical evidence from Kenya M-Pesa",
+      "Confidence": NaN
+    },
+    {
+      "Event": "positive",
+      "Event Year": null,
+      "Indicator": NaN,
+      "Direction": "3.0",
+      "Magnitude (pp)": 6.0,
+      "Lag (months)": "Evidence from similar markets",
+      "Confidence": NaN
+    },
+    {
+      "Event": "EVENT_TELEBIRR",
+      "Event Year": null,
+      "Indicator": "ACC_MM_ACCOUNT",
+      "Direction": "positive",
+      "Magnitude (pp)": 4.75,
+      "Lag (months)": "36",
+      "Confidence": "high"
+    },
+    {
+      "Event": "EVENT_TELEBIRR",
+      "Event Year": null,
+      "Indicator": "ACC_OWNERSHIP",
+      "Direction": "positive",
+      "Magnitude (pp)": 3.0,
+      "Lag (months)": "24",
+      "Confidence": "medium"
+    },
+    {
+      "Event": "EVENT_MPESA",
+      "Event Year": null,
+      "Indicator": "ACC_MM_ACCOUNT",
+      "Direction": "positive",
+      "Magnitude (pp)": 2.0,
+      "Lag (months)": "18",
+      "Confidence": "medium"
+    },
+    {
+      "Event": "EVENT_MPESA",
+      "Event Year": null,
+      "Indicator": "USG_DIGITAL_PAYMENT",
+      "Direction": "positive",
+      "Magnitude (pp)": 5.0,
+      "Lag (months)": "12",
+      "Confidence": "medium"
+    },
+    {
+      "Event": "EVENT_SAFARICOM",
+      "Event Year": null,
+      "Indicator": "USG_DIGITAL_PAYMENT",
+      "Direction": "positive",
+      "Magnitude (pp)": 3.0,
+      "Lag (months)": "24",
+      "Confidence": "low"
+    },
+    {
+      "Event": "EVENT_SAFARICOM",
+      "Event Year": null,
+      "Indicator": "ACC_OWNERSHIP",
+      "Direction": "positive",
+      "Magnitude (pp)": 2.0,
+      "Lag (months)": "24",
+      "Confidence": "low"
+    },
+    {
+      "Event": "EVENT_NFIS_II",
+      "Event Year": null,
+      "Indicator": "ACC_OWNERSHIP",
+      "Direction": "positive",
+      "Magnitude (pp)": 5.0,
+      "Lag (months)": "36",
+      "Confidence": "high"
+    }
+  ]
+}
