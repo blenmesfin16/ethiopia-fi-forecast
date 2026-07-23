@@ -1,0 +1,181 @@
+{
+  "forecast_years": [
+    2025,
+    2026,
+    2027
+  ],
+  "base_values": {
+    "ACC_OWNERSHIP": 49.0,
+    "ACC_MM_ACCOUNT": 9.45,
+    "USG_DIGITAL_PAYMENT": 35.0
+  },
+  "growth_rates": {
+    "ACC_OWNERSHIP": 2.844322344322345,
+    "ACC_MM_ACCOUNT": 0.028392837036021797,
+    "USG_DIGITAL_PAYMENT": 1.896551724137932
+  },
+  "baseline_forecasts": {
+    "ACC_OWNERSHIP": {
+      "years": [
+        2025,
+        2026,
+        2027
+      ],
+      "forecasts": [
+        51.84432234432234,
+        54.688644688644686,
+        57.53296703296703
+      ]
+    },
+    "ACC_MM_ACCOUNT": {
+      "years": [
+        2025,
+        2026,
+        2027
+      ],
+      "forecasts": [
+        9.47839283703602,
+        9.506785674072042,
+        9.535178511108063
+      ]
+    },
+    "USG_DIGITAL_PAYMENT": {
+      "years": [
+        2025,
+        2026,
+        2027
+      ],
+      "forecasts": [
+        36.89655172413793,
+        38.79310344827586,
+        40.68965517241379
+      ]
+    }
+  },
+  "event_forecasts": {
+    "ACC_OWNERSHIP": {
+      "years": [
+        2025,
+        2026,
+        2027
+      ],
+      "forecasts": [
+        59.84432234432234,
+        64.68864468864469,
+        67.53296703296704
+      ],
+      "impacts": [
+        8.0,
+        2.0,
+        0
+      ]
+    },
+    "ACC_MM_ACCOUNT": {
+      "years": [
+        2025,
+        2026,
+        2027
+      ],
+      "forecasts": [
+        9.47839283703602,
+        9.506785674072042,
+        9.535178511108063
+      ],
+      "impacts": [
+        0,
+        0,
+        0
+      ]
+    },
+    "USG_DIGITAL_PAYMENT": {
+      "years": [
+        2025,
+        2026,
+        2027
+      ],
+      "forecasts": [
+        36.89655172413793,
+        38.79310344827586,
+        40.68965517241379
+      ],
+      "impacts": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "scenario_forecasts": {
+    "ACC_OWNERSHIP": {
+      "Pessimistic": [
+        56.644322344322354,
+        60.6886446886447,
+        63.53296703296704
+      ],
+      "Base": [
+        59.84432234432234,
+        64.68864468864469,
+        67.53296703296704
+      ],
+      "Optimistic": [
+        63.04432234432233,
+        68.68864468864467,
+        71.53296703296702
+      ]
+    },
+    "ACC_MM_ACCOUNT": {
+      "Pessimistic": [
+        9.47839283703602,
+        9.506785674072042,
+        9.535178511108063
+      ],
+      "Base": [
+        9.47839283703602,
+        9.506785674072042,
+        9.535178511108063
+      ],
+      "Optimistic": [
+        9.47839283703602,
+        9.506785674072042,
+        9.535178511108063
+      ]
+    },
+    "USG_DIGITAL_PAYMENT": {
+      "Pessimistic": [
+        36.89655172413793,
+        38.79310344827586,
+        40.68965517241379
+      ],
+      "Base": [
+        36.89655172413793,
+        38.79310344827586,
+        40.68965517241379
+      ],
+      "Optimistic": [
+        36.89655172413793,
+        38.79310344827586,
+        40.68965517241379
+      ]
+    }
+  },
+  "targets": [
+    {
+      "indicator": "TARGET_ACC_OWNERSHIP",
+      "value": 60.0,
+      "year": 2027
+    }
+  ],
+  "methodology": {
+    "approach": "Event-augmented trend forecasting",
+    "sources": [
+      "Global Findex Database",
+      "GSMA Reports",
+      "National Bank of Ethiopia"
+    ],
+    "assumptions": [
+      "Events have additive impacts",
+      "Impacts grow linearly over lag period",
+      "Base growth continues at historical rates"
+    ]
+  }
+}

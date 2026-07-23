@@ -1,0 +1,7 @@
+Source,Description,Impact Level,Mitigation
+Event Impact Magnitude,Uncertainty in how much each event will affect indicators,High,Sensitivity analysis with scenarios (60%-140% of impact)
+Timing of Events,When events actually occur vs. planned dates,Medium,"Conservative assumptions, lag periods included"
+Base Growth Rate,Natural growth trend without events,Medium,Use of multiple growth rate estimation methods
+Data Limitations,Limited historical data points (5 Findex surveys),High,"Use of comparable country evidence, conservative ranges"
+External Factors,"Economic conditions, regulatory changes, competition",Medium,"Scenario analysis, expert review"
+Interaction Effects,Events may not be additive (synergy or crowding out),Low,Conservative assumption of additive effects
